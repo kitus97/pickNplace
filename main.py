@@ -8,7 +8,7 @@ import pybullet_data
 from src.simulator import Detection, next_piece
 
 # ---------- Settings ----------
-NUM_CUBES = 6
+NUM_CUBES = 10
 SEED = 42
 TIME_STEP = 1./240.
 
@@ -23,7 +23,7 @@ CLAW_LINK = 11
 HOME = [0, -math.pi/4, 0, -3*math.pi/4, 0, math.pi/2, math.pi/4]
 DOWN = p.getQuaternionFromEuler([math.pi, 0, 0])
 OPEN_CLAW = 0.04
-ARM_SPEED = 5
+ARM_SPEED = 2
 
 # Heights
 CUBE_Z = 0.025          # cube resting on the floor
